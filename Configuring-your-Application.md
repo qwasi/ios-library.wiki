@@ -63,7 +63,7 @@ $ pod update
 1.  In the Project you must adjust the _Build Settings_ <span class="fa fa-long-arrow-right"></span> _Other Linker flags_ to contain **-ObjC**
 
 2.  This setting can be found by selecting _All_ _Combined_ and typing _other linker_ in the search field
-<br><br>![Step_2](https://github.com/qwasi/ios-library/wiki/Step_2.2c.png)
+<br><br>![Step_2](https://github.com/wiki/qwasi/ios-library/Step_2.2c.png)
 
 3.  Set the **Provisioning Profile - Debug** in the _Code Signing_ section.  If you do not see your Provisioning Profile with your _Bundle Identifier_ you will need to update your Apple Developer Account and/or Update the Accounts
 
