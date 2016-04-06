@@ -72,7 +72,46 @@ $ pod update
 
 ![Step_4](Step_4.png)
 
-### Step 3 - Configure `AppDelegate.h` and `AppDelegate.m`
+### Step 3 - Configure your Application to communicate with QWASI
+
+For your application to communicate with QWASI it must set the following properties.
+
+1.  The _App Id_ you received from your QWASI Account Manager.
+
+2.  The _API Key_ you received from your QWASI Account Manager.
+
+3.  _Optional_ - if you are using a QWASI API Server other than https://api.qwasi.com/v1 you will also need an _API URL_ as well
+
+You can configure these properties either in code by calling `[[Qwasi shared] configureWithApplication]` or by adding a `Qwasi.plist` file to your project.
+
+#### 3.1.1 Setting the properties programatically
+
+To set the properties in code you should call `configureWithApplication` in your `AppDelegate.m` as follows
+
+```objc
+[[Qwasi shared] configureWithApplication:(NSString *) withApiKey:(NSString *) withApiUrl:(NSString *)];
+```
+
+#### 3.1.2 Configuring a Qwasi.plist file
+
+1.  In the _xCode Project Navigator_ drill down into the _Supporting Files_ and create a _New File_ (by right clicking).
+
+2.  Select _Property List_ and press _Next_
+
+3.  Save the file with the name _Qwasi.plist_
+
+4.  Create an `appId` property by clicking on the <span class="fa fa-plus-circle"></span> as shown below.
+
+5.  Set the `appId` value to the _App Id_ you received from your QWASI Account Manager.
+
+6.  Also create a `apiKey` property and set the value to the _API Key_ you received from your QWASI Account Manager.
+
+7.  _Optional_ - if you are using a QWASI API Server other than https://api.qwasi.com/v1 you can add `apiUrl` as well
+
+![Step_1](Step_4.7.png)
+
+
+### Step 4 - Configure `AppDelegate.h` and `AppDelegate.m`
 
 The `AppDelegate.h` needs to import the Qwasi header file.
 
@@ -168,43 +207,6 @@ The code for achieving these steps is detailed below:
 
 
 
-### Step 4 - Configure your Application to communicate with QWASI
-
-For your application to communicate with QWASI it must set the following properties.
-
-1.  The _App Id_ you received from your QWASI Account Manager.
-
-2.  The _API Key_ you received from your QWASI Account Manager.
-
-3.  _Optional_ - if you are using a QWASI API Server other than https://api.qwasi.com/v1 you will also need an _API URL_ as well
-
-You can configure these properties either in code by calling `[[Qwasi shared] configureWithApplication]` or by adding a `Qwasi.plist` file to your project.
-
-#### 4.1.1 Setting the properties programatically
-
-To set the properties in code you should call `configureWithApplication` in your `AppDelegate.m` as follows
-
-```objc
-[[Qwasi shared] configureWithApplication:(NSString *) withApiKey:(NSString *) withApiUrl:(NSString *)];
-```
-
-#### 4.1.2 Configuring a Qwasi.plist file
-
-1.  In the _xCode Project Navigator_ drill down into the _Supporting Files_ and create a _New File_ (by right clicking).
-
-2.  Select _Property List_ and press _Next_
-
-3.  Save the file with the name _Qwasi.plist_
-
-4.  Create an `appId` property by clicking on the <span class="fa fa-plus-circle"></span> as shown below.
-
-5.  Set the `appId` value to the _App Id_ you received from your QWASI Account Manager.
-
-6.  Also create a `apiKey` property and set the value to the _API Key_ you received from your QWASI Account Manager.
-
-7.  _Optional_ - if you are using a QWASI API Server other than https://api.qwasi.com/v1 you can add `apiUrl` as well
-
-<br><br>![Step_1](https://raw.githubusercontent.com/qwasi/ios-library/Step_4.7.png)
 
 #### Sending a Push Notification.
 
