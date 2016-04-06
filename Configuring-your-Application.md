@@ -38,7 +38,9 @@ source 'https://github.com/CocoaPods/Specs.git'
 
 xcodeproj '<YourProjectName>.xcodeproj'
 
-target "<ProjectName>" do
+target "<YourProjectName>" do
+    <YourOtherPods>
+    ...
     pod 'Qwasi', '~>2.1.20-dev'
 end
 ```
