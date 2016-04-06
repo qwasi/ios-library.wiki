@@ -53,7 +53,7 @@ $ pod update
 
 5- Reopen your project using the newly created <YourProjectName>.xcodeproj
 
-<br>![Step_5](https://raw.githubusercontent.com/wiki/qwasi/ios-library/Step_1.5.png)
+![Step_5](Step_1.5.png)
 
 [](Comment > For Step by Step instructions on creating a new application that receives push notifications from scratch visit the [Simple iOS Push App Tutorial](ios-simple-example).)
 
@@ -63,13 +63,14 @@ $ pod update
 1.  In the Project you must adjust the _Build Settings_ <span class="fa fa-long-arrow-right"></span> _Other Linker flags_ to contain **-ObjC**
 
 2.  This setting can be found by selecting _All_ _Combined_ and typing _other linker_ in the search field
-<br><br>![Step_2](https://github.com/wiki/qwasi/ios-library/Step_2.2c.png)
+
+![Step_2](Step_2.2c.png)
 
 3.  Set the **Provisioning Profile - Debug** in the _Code Signing_ section.  If you do not see your Provisioning Profile with your _Bundle Identifier_ you will need to update your Apple Developer Account and/or Update the Accounts
 
 4. Disable Bitcode in the build settings if not required for your project, failing to do so can result in compilation errors
 
-<br>![Step_4](https://raw.githubusercontent.com/qwasi/ios-library/.Step_4.png)
+![Step_4](Step_4.png)
 
 ### Step 3 - Configure `AppDelegate.h` and `AppDelegate.m`
 
