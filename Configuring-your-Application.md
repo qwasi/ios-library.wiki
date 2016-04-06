@@ -53,7 +53,7 @@ $ pod update
 
 5- Reopen your project using the newly created <YourProjectName>.xcodeproj
 
-<br>![Step_5](https://raw.githubusercontent.com/qwasi/ios-library/wiki/Step_1.5.png)
+<br>![Step_5](https://raw.githubusercontent.com/wiki/qwasi/ios-library/Step_1.5.png)
 
 [](Comment > For Step by Step instructions on creating a new application that receives push notifications from scratch visit the [Simple iOS Push App Tutorial](ios-simple-example).)
 
