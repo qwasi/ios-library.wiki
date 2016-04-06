@@ -51,7 +51,7 @@ _Note: This podfile is for cocoapods version 1.0.0_
 $ pod update
 ```
 
-5- Reopen your project using the newly created <YourProjectName>.xcodeproj
+5- Reopen your project using the newly created <YourProjectName>.xcworkspace
 
 ![Step_5](Step_1.5.png)
 
